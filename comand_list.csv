@@ -1,0 +1,38 @@
+    1  git config --global user.name "Artem"
+    2  git config --global user.email "shvartemm@gmail.com"
+    3  git clone https://github.com/ataam/HW_10
+    4  cd HW_10
+    5  touch text_ignore.txt
+    6  nano .gitignore
+    7  git status
+    8  git add .
+    9  git status
+   10  git commit -m "Add .gitignore rule for text_ignore.txt"
+   11  clear
+   12  touch main_test.txt
+   13  git add .
+   14  git commit -m "Add empty main_test.txt file"
+   15  clear
+   16  git chekout -n develop
+   17  git chekout -b develop
+   18  git checkout -b develop
+   19  touch develop_test.txt
+   20  git add .
+   21   git commit -m "Add empty main_test.txt file"
+   22  echo "just a small change" >> develop_test.txt
+   23  git status
+   24  git add .
+   25  git commit -m "Update develop_test.txt with a small change"
+   26  git checkout main
+   27  git merge develope
+   28  git merge develop
+   29  git log --online  --grapg --all
+   30  git log --oneline  --graph --all
+   31  clear
+   32  history > comand_list.csv
+   33  history 0 > comand_list.csv
+   34  git add .
+   35  git commit -m "Add command_list.csv with bash history"
+   36  git push origin main
+   37  git push origin main
+   38  history > comand_list.csv
